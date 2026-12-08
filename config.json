@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "ibiqlik/action-yamllint",
+    "synced_tag": "v3.1.1",
+    "synced_commit": "2576378a8e339169678f9939646ee3ee325e845c",
+    "archived": false
+  }
+}
